@@ -1,0 +1,4 @@
+id_estudiante (Clave principal: Identificador único, numérico)
+nombre (Texto)
+fecha_nacimiento (Fecha)
+email (Texto) 
